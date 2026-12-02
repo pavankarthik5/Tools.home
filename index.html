@@ -559,8 +559,8 @@
   <!-- Fixed Header -->
   <header>
     <div class="brand" onclick="goHome()">
-      <div class="brand-badge">TH</div>
-      <div class="brand-text">TOOLS <span>HOME</span></div>
+      <img src="./header_logo.png" alt="TOOLS HOME" style="height: 42px; width: auto; max-width: 240px; object-fit: contain; display: block;" onerror="this.style.display='none'; document.getElementById('brand-text-fallback').style.display='block';" />
+      <div class="brand-text" id="brand-text-fallback" style="display: none;">TOOLS <span>HOME</span></div>
     </div>
     <button class="menu-btn" onclick="toggleDrawer()" aria-label="Open menu">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
